@@ -39,10 +39,10 @@ The package is not on Packagist yet. Add the GitHub repository to the `composer.
 }
 ```
 
-Then install the `main` branch. The repository has no tag yet, so Composer needs `:dev-main`:
+Then install the package. Composer gets the newest release tag:
 
 ```bash
-composer require byomailer/byomailer-php:dev-main
+composer require byomailer/byomailer-php
 ```
 
 The repository is public, so Composer needs no token.
